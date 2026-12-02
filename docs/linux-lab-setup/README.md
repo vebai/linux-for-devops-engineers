@@ -16,7 +16,7 @@ Choose **one** path below.
 ## Option A — VirtualBox (Windows, Linux, or compatible macOS hosts)
 
 1. Download and install [Oracle VirtualBox](https://www.virtualbox.org/wiki/Downloads) for your host operating system. Check its supported host and guest architectures before proceeding.
-2. Download an Ubuntu Desktop LTS ISO from the link above.
+2. [Download an Ubuntu Desktop LTS ISO](https://ubuntu.com/download/desktop). Under **LTS**, choose the download that matches your computer’s architecture.
 3. Open VirtualBox and select **New**.
 4. Name the VM `linux-devops-lab`, select Linux/Ubuntu as the guest operating system, and choose the ISO.
 5. **Choose an interactive installation** (skip the unattended install option if shown), so you can create and check your own Ubuntu user account.
@@ -35,7 +35,7 @@ Ubuntu also provides an [illustrated VirtualBox guide](https://ubuntu.com/tutori
 Use **VMware Workstation** on Windows/Linux or **VMware Fusion** on macOS.
 
 1. Download the appropriate edition from the [VMware desktop hypervisor page](https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion). Downloads may require a Broadcom account.
-2. Download an Ubuntu Desktop LTS installation ISO.
+2. [Download an Ubuntu Desktop LTS ISO](https://ubuntu.com/download/desktop). Under **LTS**, choose the download that matches your computer’s architecture.
 3. For **Apple Silicon Macs**, use an **Ubuntu ARM64 ISO**, not the x86-64 ISO. VMware Fusion on Apple Silicon runs ARM guest operating systems.
 4. Open VMware and select **Create a New Virtual Machine** (Workstation) or **File → New** (Fusion).
 5. Choose the option to install an operating system **from an ISO/disc image**, then select your Ubuntu ISO.
